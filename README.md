@@ -1,11 +1,11 @@
 <img src="https://github.com/pdt1806/pdt1806/blob/main/banner.png?raw=true" style="margin-bottom: 20px">
-<h1 align="center">Eggu desu~! 👋</h1>
+<h1 align="center">Hi, I'm Benny! 👋</h1>
 
-<p align="center">An ordinary high school student who enjoys and wants to know more about programming.</p>
+<p align="center">A college student who enjoys and wants to know more about programming.</p>
 <p align="center">Specializing in front-end development while also having a keen interest in back-end development.</p>
-<p align="center">I'm still young and confident that I'll achieve much more in the future.</p>
+<!-- <p align="center">I'm still young and confident that I'll achieve much more in the future.</p> -->
 
-## 💻 Tech Preferences
+<!-- ## 💻 Tech Preferences
 
 ### Programming Languages
 
@@ -13,8 +13,7 @@
 ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E)
 ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
 ![Dart](https://img.shields.io/badge/dart-%230175C2.svg?style=for-the-badge&logo=dart&logoColor=white)
-
-<!-- ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) -->
+![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white)
 
 ### Front-end Development
 
@@ -42,7 +41,7 @@
 ![Adobe Photoshop](https://img.shields.io/badge/adobe_photoshop-%2331A8FF.svg?style=for-the-badge&logo=adobe%20photoshop&logoColor=white)
 ![Adobe Illustrator](https://img.shields.io/badge/adobe%20illustrator-%23FF9A00.svg?style=for-the-badge&logo=adobe%20illustrator&logoColor=white)
 ![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white)
-![Wondershare Filmora](https://img.shields.io/badge/Wondershare_Filmora-100000?style=for-the-badge&logo=wondersharefilmora&logoColor=55e4c4&color=19384c)
+![Wondershare Filmora](https://img.shields.io/badge/Wondershare_Filmora-100000?style=for-the-badge&logo=wondersharefilmora&logoColor=55e4c4&color=19384c) -->
 
 ## 🌟 Hobbies
 
@@ -58,7 +57,7 @@ Things I do in my free time:
 
 <a href="https://discord.com/users/458550515614351360" target="_blank"><img width="450px" src="https://disi-api.bennynguyen.dev/largecard/458550515614351360?&bg1=96D7FF&bg2=D3CFFF&activity=true&mood=true&created=true&aboutMe=This%20is%20my%20Discord%20account!%0A%0ACurious%20about%20this%20card%3F%20Check%20out%20the%20repository%0Apdt1806%2Fdiscord-status-as-image&pronouns=egg%2Feggu&bannerID=cd6wtmctfzjkm82"></img></a>
 
-```py
+<!-- ```py
 while SuiChanIsCute:
     print('すいちゃんは今日もかわいい！')
 ```
@@ -66,4 +65,4 @@ while SuiChanIsCute:
 ```js
 console.log(myself.name);
 // Output: Benny Nguyen
-```
+``` -->
